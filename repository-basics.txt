@@ -1,0 +1,21 @@
+GITHUB REPOSITORY BASICS
+
+WHAT IS A REPOSITORY?
+
+A repository (often called a repo) is a storage location for a project's files and folders. When Git is used, the repository also keeps a history of changes made to those files.
+
+WHY IS A REPOSITORY USED?
+
+1. To store source code and other project files in one place.
+2. To track changes and view earlier versions.
+3. To collaborate with other users.
+4. To organise project documents and resources.
+5. To share a project with others.
+
+PUBLIC AND PRIVATE REPOSITORIES
+
+A public repository can be viewed by anyone. A private repository is restricted to the owner and people who have been granted access.
+
+COMMON REPOSITORY CONTENTS
+
+A repository may contain source-code files, text documents, images, folders, configuration files, and a README.md file. The README usually introduces the project and explains what it contains.

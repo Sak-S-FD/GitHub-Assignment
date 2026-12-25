@@ -1,0 +1,21 @@
+FEATURES AND ADVANTAGES OF GITHUB
+
+IMPORTANT FEATURES
+
+1. Version Control: GitHub stores the history of changes made to project files.
+2. Repositories: A repository stores project files, folders, and revision history.
+3. Collaboration: Multiple people can contribute to the same project.
+4. Branching: Users can work on separate versions of a project without changing the main branch.
+5. Pull Requests: Contributors can propose changes and request review before merging them.
+6. Issues: Issues help teams record bugs, tasks, and improvement ideas.
+7. README Files: README files explain a project's purpose, contents, and usage.
+8. Access Control: Repository owners can manage who can view or contribute to a project.
+
+ADVANTAGES
+
+- Helps organise and back up project files online.
+- Makes it easier to work with other developers.
+- Keeps a record of project changes.
+- Supports open-source projects and community contributions.
+- Helps users share their work through public repositories.
+- Supports project planning and issue tracking.

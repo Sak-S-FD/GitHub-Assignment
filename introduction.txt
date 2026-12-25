@@ -1,0 +1,11 @@
+GITHUB INTRODUCTION
+
+GitHub is a web-based platform for hosting and managing software development projects. It was launched in 2008 and is built around Git, a distributed version control system.
+
+GitHub helps developers store project files, track changes, collaborate with others, review code, and manage projects. It is used by students, individual programmers, open-source communities, and software development teams.
+
+HISTORY AND PURPOSE
+
+Git was created by Linus Torvalds in 2005. GitHub was launched in 2008 to provide an online platform for projects that use Git. Microsoft acquired GitHub in 2018.
+
+The main purpose of GitHub is to make version control and collaboration easier. It provides online repositories where users can keep project files and their change history.
